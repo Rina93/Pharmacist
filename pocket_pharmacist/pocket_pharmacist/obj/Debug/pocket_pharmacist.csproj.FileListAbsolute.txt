@@ -1,0 +1,10 @@
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\bin\Debug\pocket_pharmacist.exe.config
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\bin\Debug\pocket_pharmacist.exe
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\bin\Debug\pocket_pharmacist.pdb
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.csproj.AssemblyReference.cache
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.Properties.Resources.resources
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.csproj.GenerateResource.cache
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.csproj.CoreCompileInputs.cache
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.exe
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.pdb
+C:\Users\Rina\Desktop\Университет\Программирование\pocket_pharmacist\pocket_pharmacist\obj\Debug\pocket_pharmacist.MainForm.resources
